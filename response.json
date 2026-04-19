@@ -1,0 +1,2681 @@
+{
+  "document_hash": "8c501d261ee483e871e14cd51d0d1e0547afa744fd90ee355735bc662596caa1",
+  "cached": true,
+  "model": "ds4sd/docling-layout-egret-xlarge",
+  "pages": [
+    {
+      "page": 1,
+      "detections": [
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9829,
+          "bbox": {
+            "x_min": 506,
+            "y_min": 1197,
+            "x_max": 756,
+            "y_max": 1365
+          },
+          "image_file": "8e2f8737822447679210586953de2205.png",
+          "s3_key": "pictures/8e2f8737822447679210586953de2205.png"
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9817,
+          "bbox": {
+            "x_min": 731,
+            "y_min": 283,
+            "x_max": 1166,
+            "y_max": 575
+          },
+          "image_file": "f88b99dc8ac34760bb369bd766bd38c1.png",
+          "s3_key": "pictures/f88b99dc8ac34760bb369bd766bd38c1.png"
+        },
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.9385,
+          "bbox": {
+            "x_min": 331,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9359,
+          "bbox": {
+            "x_min": 386,
+            "y_min": 855,
+            "x_max": 643,
+            "y_max": 1091
+          },
+          "image_file": "e40270dc10be495f80e18e1ffce2efc5.png",
+          "s3_key": "pictures/e40270dc10be495f80e18e1ffce2efc5.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9345,
+          "bbox": {
+            "x_min": 130,
+            "y_min": 1120,
+            "x_max": 1146,
+            "y_max": 1188
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9165,
+          "bbox": {
+            "x_min": 310,
+            "y_min": 580,
+            "x_max": 424,
+            "y_max": 600
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9134,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 404,
+            "x_max": 569,
+            "y_max": 458
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9124,
+          "bbox": {
+            "x_min": 305,
+            "y_min": 523,
+            "x_max": 538,
+            "y_max": 548
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.9096,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 254,
+            "x_max": 344,
+            "y_max": 286
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9028,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 580,
+            "x_max": 301,
+            "y_max": 600
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9021,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 552,
+            "x_max": 320,
+            "y_max": 576
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8991,
+          "bbox": {
+            "x_min": 327,
+            "y_min": 552,
+            "x_max": 539,
+            "y_max": 572
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8811,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 523,
+            "x_max": 297,
+            "y_max": 543
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.879,
+          "bbox": {
+            "x_min": 415,
+            "y_min": 113,
+            "x_max": 897,
+            "y_max": 171
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8788,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 809,
+            "x_max": 593,
+            "y_max": 834
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Caption",
+          "class_id": 0,
+          "score": 0.8776,
+          "bbox": {
+            "x_min": 818,
+            "y_min": 581,
+            "x_max": 1073,
+            "y_max": 604
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8594,
+          "bbox": {
+            "x_min": 241,
+            "y_min": 494,
+            "x_max": 360,
+            "y_max": 514
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.841,
+          "bbox": {
+            "x_min": 205,
+            "y_min": 752,
+            "x_max": 668,
+            "y_max": 778
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.8352,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 314,
+            "x_max": 368,
+            "y_max": 340
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8279,
+          "bbox": {
+            "x_min": 1171,
+            "y_min": 78,
+            "x_max": 1179,
+            "y_max": 94
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.7706,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 375,
+            "x_max": 250,
+            "y_max": 399
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7569,
+          "bbox": {
+            "x_min": 206,
+            "y_min": 494,
+            "x_max": 234,
+            "y_max": 514
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Caption",
+          "class_id": 0,
+          "score": 0.7547,
+          "bbox": {
+            "x_min": 658,
+            "y_min": 1040,
+            "x_max": 870,
+            "y_max": 1062
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.2074,
+          "bbox": {
+            "x_min": 623,
+            "y_min": 481,
+            "x_max": 638,
+            "y_max": 500
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.0782,
+          "bbox": {
+            "x_min": 513,
+            "y_min": 621,
+            "x_max": 822,
+            "y_max": 729
+          },
+          "image_file": "63ea38b643f44ceca53ad7245fa401f3.png",
+          "s3_key": "pictures/63ea38b643f44ceca53ad7245fa401f3.png"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "detections": [
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9357,
+          "bbox": {
+            "x_min": 162,
+            "y_min": 1110,
+            "x_max": 501,
+            "y_max": 1440
+          },
+          "image_file": "1af55d914f9b4bcd97a86e506e488d6a.png",
+          "s3_key": "pictures/1af55d914f9b4bcd97a86e506e488d6a.png"
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9324,
+          "bbox": {
+            "x_min": 735,
+            "y_min": 203,
+            "x_max": 1079,
+            "y_max": 568
+          },
+          "image_file": "21b64fee3f454c27bbdc73c2a6571ca5.png",
+          "s3_key": "pictures/21b64fee3f454c27bbdc73c2a6571ca5.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.875,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 265,
+            "x_max": 686,
+            "y_max": 315
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.8703,
+          "bbox": {
+            "x_min": 331,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8634,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1458,
+            "x_max": 1093,
+            "y_max": 1513
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.8502,
+          "bbox": {
+            "x_min": 206,
+            "y_min": 102,
+            "x_max": 309,
+            "y_max": 128
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8426,
+          "bbox": {
+            "x_min": 1169,
+            "y_min": 78,
+            "x_max": 1181,
+            "y_max": 95
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8032,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 687,
+            "x_max": 854,
+            "y_max": 740
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7981,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 913,
+            "x_max": 667,
+            "y_max": 989
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.778,
+          "bbox": {
+            "x_min": 555,
+            "y_min": 1199,
+            "x_max": 977,
+            "y_max": 1277
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.7775,
+          "bbox": {
+            "x_min": 885,
+            "y_min": 625,
+            "x_max": 1095,
+            "y_max": 843
+          },
+          "image_file": "d02fdab1ada54b9287e372d7f56438db.png",
+          "s3_key": "pictures/d02fdab1ada54b9287e372d7f56438db.png"
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.774,
+          "bbox": {
+            "x_min": 747,
+            "y_min": 863,
+            "x_max": 1104,
+            "y_max": 1071
+          },
+          "image_file": "90352ae6be6e459b805fe86fe3f54b50.png",
+          "s3_key": "pictures/90352ae6be6e459b805fe86fe3f54b50.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.712,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 160,
+            "x_max": 655,
+            "y_max": 186
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.6283,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 195,
+            "x_max": 540,
+            "y_max": 228
+          },
+          "image_file": null,
+          "s3_key": null
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "detections": [
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9734,
+          "bbox": {
+            "x_min": 378,
+            "y_min": 125,
+            "x_max": 840,
+            "y_max": 868
+          },
+          "image_file": "af13a47b286643059b0c2125e911a525.png",
+          "s3_key": "pictures/af13a47b286643059b0c2125e911a525.png"
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9718,
+          "bbox": {
+            "x_min": 639,
+            "y_min": 1237,
+            "x_max": 856,
+            "y_max": 1538
+          },
+          "image_file": "dd4bc1196b3d46c3bc6eee303cd566fb.png",
+          "s3_key": "pictures/dd4bc1196b3d46c3bc6eee303cd566fb.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9314,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 1155,
+            "x_max": 1159,
+            "y_max": 1208
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.91,
+          "bbox": {
+            "x_min": 305,
+            "y_min": 1298,
+            "x_max": 510,
+            "y_max": 1323
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.9088,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1005,
+            "x_max": 498,
+            "y_max": 1037
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9012,
+          "bbox": {
+            "x_min": 240,
+            "y_min": 1269,
+            "x_max": 360,
+            "y_max": 1289
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8992,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 1355,
+            "x_max": 303,
+            "y_max": 1375
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8941,
+          "bbox": {
+            "x_min": 311,
+            "y_min": 1355,
+            "x_max": 424,
+            "y_max": 1375
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8878,
+          "bbox": {
+            "x_min": 326,
+            "y_min": 1326,
+            "x_max": 505,
+            "y_max": 1351
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.8863,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1126,
+            "x_max": 251,
+            "y_max": 1151
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8827,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 1297,
+            "x_max": 299,
+            "y_max": 1318
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.874,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 1326,
+            "x_max": 310,
+            "y_max": 1351
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8543,
+          "bbox": {
+            "x_min": 1170,
+            "y_min": 78,
+            "x_max": 1180,
+            "y_max": 95
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8428,
+          "bbox": {
+            "x_min": 206,
+            "y_min": 1268,
+            "x_max": 234,
+            "y_max": 1288
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.8408,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 1065,
+            "x_max": 368,
+            "y_max": 1090
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8176,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 1215,
+            "x_max": 520,
+            "y_max": 1236
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.7082,
+          "bbox": {
+            "x_min": 331,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "detections": [
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8997,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 918,
+            "x_max": 1167,
+            "y_max": 969
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.859,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 782,
+            "x_max": 1012,
+            "y_max": 808
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8232,
+          "bbox": {
+            "x_min": 1170,
+            "y_min": 78,
+            "x_max": 1181,
+            "y_max": 94
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8222,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 879,
+            "x_max": 922,
+            "y_max": 905
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.7806,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 754,
+            "x_max": 620,
+            "y_max": 776
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7346,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 841,
+            "x_max": 436,
+            "y_max": 862
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.7064,
+          "bbox": {
+            "x_min": 129,
+            "y_min": 983,
+            "x_max": 1007,
+            "y_max": 1528
+          },
+          "image_file": "4dd67d9a30344dbfaa23d4c5a0342d4d.png",
+          "s3_key": "pictures/4dd67d9a30344dbfaa23d4c5a0342d4d.png"
+        },
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.665,
+          "bbox": {
+            "x_min": 330,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6614,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 812,
+            "x_max": 203,
+            "y_max": 834
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.6099,
+          "bbox": {
+            "x_min": 205,
+            "y_min": 131,
+            "x_max": 323,
+            "y_max": 157
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5852,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 437,
+            "x_max": 661,
+            "y_max": 464
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.4958,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 225,
+            "x_max": 558,
+            "y_max": 285
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.432,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 187,
+            "x_max": 593,
+            "y_max": 213
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.1489,
+          "bbox": {
+            "x_min": 927,
+            "y_min": 689,
+            "x_max": 944,
+            "y_max": 714
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.1215,
+          "bbox": {
+            "x_min": 635,
+            "y_min": 341,
+            "x_max": 743,
+            "y_max": 374
+          },
+          "image_file": "7d5638b645c24b219499323bed5aecf0.png",
+          "s3_key": "pictures/7d5638b645c24b219499323bed5aecf0.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.0847,
+          "bbox": {
+            "x_min": 896,
+            "y_min": 413,
+            "x_max": 916,
+            "y_max": 436
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.0613,
+          "bbox": {
+            "x_min": 500,
+            "y_min": 576,
+            "x_max": 641,
+            "y_max": 701
+          },
+          "image_file": "87259e956a484c6f9901ea06b5dc8d2c.png",
+          "s3_key": "pictures/87259e956a484c6f9901ea06b5dc8d2c.png"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "detections": [
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.9355,
+          "bbox": {
+            "x_min": 330,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.8835,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 104,
+            "x_max": 319,
+            "y_max": 136
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.8649,
+          "bbox": {
+            "x_min": 141,
+            "y_min": 208,
+            "x_max": 1176,
+            "y_max": 1363
+          },
+          "image_file": "297054973e3f454d9192942cb9cf0f86.png",
+          "s3_key": "pictures/297054973e3f454d9192942cb9cf0f86.png"
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8221,
+          "bbox": {
+            "x_min": 1170,
+            "y_min": 78,
+            "x_max": 1180,
+            "y_max": 95
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.7466,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 173,
+            "x_max": 525,
+            "y_max": 200
+          },
+          "image_file": null,
+          "s3_key": null
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "detections": [
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.6875,
+          "bbox": {
+            "x_min": 157,
+            "y_min": 149,
+            "x_max": 1151,
+            "y_max": 834
+          },
+          "image_file": "2ee3cdee51e0433d915202734a068b7c.png",
+          "s3_key": "pictures/2ee3cdee51e0433d915202734a068b7c.png"
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.6696,
+          "bbox": {
+            "x_min": 205,
+            "y_min": 96,
+            "x_max": 475,
+            "y_max": 123
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.6495,
+          "bbox": {
+            "x_min": 158,
+            "y_min": 1074,
+            "x_max": 493,
+            "y_max": 1416
+          },
+          "image_file": "634b986bbe7a48328d8e7f522b39a7da.png",
+          "s3_key": "pictures/634b986bbe7a48328d8e7f522b39a7da.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6324,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 862,
+            "x_max": 451,
+            "y_max": 890
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.6229,
+          "bbox": {
+            "x_min": 1170,
+            "y_min": 73,
+            "x_max": 1181,
+            "y_max": 94
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.5988,
+          "bbox": {
+            "x_min": 331,
+            "y_min": 1545,
+            "x_max": 985,
+            "y_max": 1570
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5603,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1462,
+            "x_max": 645,
+            "y_max": 1516
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.5381,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 891,
+            "x_max": 160,
+            "y_max": 920
+          },
+          "image_file": "fd4d859f6e7d4a5ca4063e5f9639d2ce.png",
+          "s3_key": "pictures/fd4d859f6e7d4a5ca4063e5f9639d2ce.png"
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.482,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 994,
+            "x_max": 159,
+            "y_max": 1022
+          },
+          "image_file": "91591f4858a04de692f6d243dbe189fb.png",
+          "s3_key": "pictures/91591f4858a04de692f6d243dbe189fb.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.4659,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 953,
+            "x_max": 635,
+            "y_max": 978
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.4212,
+          "bbox": {
+            "x_min": 232,
+            "y_min": 903,
+            "x_max": 514,
+            "y_max": 924
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.3553,
+          "bbox": {
+            "x_min": 232,
+            "y_min": 1002,
+            "x_max": 529,
+            "y_max": 1023
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.2526,
+          "bbox": {
+            "x_min": 167,
+            "y_min": 900,
+            "x_max": 225,
+            "y_max": 921
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.2256,
+          "bbox": {
+            "x_min": 167,
+            "y_min": 1002,
+            "x_max": 224,
+            "y_max": 1022
+          },
+          "image_file": null,
+          "s3_key": null
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "detections": [
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.9256,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1012,
+            "x_max": 517,
+            "y_max": 1038
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.9223,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 516,
+            "x_max": 616,
+            "y_max": 549
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9207,
+          "bbox": {
+            "x_min": 892,
+            "y_min": 641,
+            "x_max": 1131,
+            "y_max": 1035
+          },
+          "image_file": "65f601f8c5eb4c8bb7b41c619fee0d87.png",
+          "s3_key": "pictures/65f601f8c5eb4c8bb7b41c619fee0d87.png"
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.9177,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 983,
+            "x_max": 405,
+            "y_max": 1010
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.9163,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 802,
+            "x_max": 516,
+            "y_max": 827
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.9129,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 773,
+            "x_max": 405,
+            "y_max": 799
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.9019,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 955,
+            "x_max": 453,
+            "y_max": 978
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.9004,
+          "bbox": {
+            "x_min": 130,
+            "y_min": 102,
+            "x_max": 414,
+            "y_max": 157
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8921,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 744,
+            "x_max": 266,
+            "y_max": 769
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8866,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1275,
+            "x_max": 503,
+            "y_max": 1299
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.8812,
+          "bbox": {
+            "x_min": 134,
+            "y_min": 241,
+            "x_max": 599,
+            "y_max": 296
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8513,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 183,
+            "x_max": 509,
+            "y_max": 208
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8496,
+          "bbox": {
+            "x_min": 1170,
+            "y_min": 78,
+            "x_max": 1181,
+            "y_max": 94
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.8358,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1194,
+            "x_max": 329,
+            "y_max": 1249
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8137,
+          "bbox": {
+            "x_min": 649,
+            "y_min": 1275,
+            "x_max": 1106,
+            "y_max": 1300
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.7492,
+          "bbox": {
+            "x_min": 275,
+            "y_min": 1517,
+            "x_max": 481,
+            "y_max": 1542
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7402,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1399,
+            "x_max": 262,
+            "y_max": 1424
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7389,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 356,
+            "x_max": 454,
+            "y_max": 381
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.7315,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 581,
+            "x_max": 748,
+            "y_max": 606
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.696,
+          "bbox": {
+            "x_min": 160,
+            "y_min": 1134,
+            "x_max": 623,
+            "y_max": 1159
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.6922,
+          "bbox": {
+            "x_min": 161,
+            "y_min": 1333,
+            "x_max": 468,
+            "y_max": 1358
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.688,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 926,
+            "x_max": 237,
+            "y_max": 947
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6776,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 896,
+            "x_max": 798,
+            "y_max": 923
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6714,
+          "bbox": {
+            "x_min": 130,
+            "y_min": 1366,
+            "x_max": 280,
+            "y_max": 1389
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6654,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 706,
+            "x_max": 407,
+            "y_max": 727
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.6628,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 392,
+            "x_max": 539,
+            "y_max": 424
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.637,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 212,
+            "x_max": 575,
+            "y_max": 238
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.6315,
+          "bbox": {
+            "x_min": 330,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.6034,
+          "bbox": {
+            "x_min": 575,
+            "y_min": 1517,
+            "x_max": 986,
+            "y_max": 1544
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5973,
+          "bbox": {
+            "x_min": 288,
+            "y_min": 1365,
+            "x_max": 521,
+            "y_max": 1388
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5632,
+          "bbox": {
+            "x_min": 278,
+            "y_min": 1399,
+            "x_max": 454,
+            "y_max": 1423
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.5522,
+          "bbox": {
+            "x_min": 277,
+            "y_min": 1428,
+            "x_max": 375,
+            "y_max": 1452
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5079,
+          "bbox": {
+            "x_min": 356,
+            "y_min": 1457,
+            "x_max": 536,
+            "y_max": 1483
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.4668,
+          "bbox": {
+            "x_min": 335,
+            "y_min": 1101,
+            "x_max": 567,
+            "y_max": 1124
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.4436,
+          "bbox": {
+            "x_min": 278,
+            "y_min": 1459,
+            "x_max": 349,
+            "y_max": 1479
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.4095,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 1102,
+            "x_max": 330,
+            "y_max": 1128
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.3227,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 868,
+            "x_max": 422,
+            "y_max": 894
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.2802,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 678,
+            "x_max": 721,
+            "y_max": 703
+          },
+          "image_file": null,
+          "s3_key": null
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "detections": [
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9686,
+          "bbox": {
+            "x_min": 912,
+            "y_min": 756,
+            "x_max": 1171,
+            "y_max": 1011
+          },
+          "image_file": "395f29acef8649b18f35b54776a1b846.png",
+          "s3_key": "pictures/395f29acef8649b18f35b54776a1b846.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9473,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 1306,
+            "x_max": 1173,
+            "y_max": 1360
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.9342,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 1364,
+            "x_max": 373,
+            "y_max": 1419
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.9297,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 971,
+            "x_max": 694,
+            "y_max": 997
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.9231,
+          "bbox": {
+            "x_min": 339,
+            "y_min": 1185,
+            "x_max": 972,
+            "y_max": 1241
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8966,
+          "bbox": {
+            "x_min": 648,
+            "y_min": 258,
+            "x_max": 1084,
+            "y_max": 285
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8848,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 884,
+            "x_max": 897,
+            "y_max": 941
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8809,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 770,
+            "x_max": 832,
+            "y_max": 820
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8793,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 1450,
+            "x_max": 1079,
+            "y_max": 1533
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8747,
+          "bbox": {
+            "x_min": 1170,
+            "y_min": 79,
+            "x_max": 1180,
+            "y_max": 95
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.8396,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 378,
+            "x_max": 260,
+            "y_max": 403
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8341,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 554,
+            "x_max": 870,
+            "y_max": 579
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.834,
+          "bbox": {
+            "x_min": 206,
+            "y_min": 619,
+            "x_max": 358,
+            "y_max": 645
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8206,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 827,
+            "x_max": 641,
+            "y_max": 853
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8096,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 463,
+            "x_max": 490,
+            "y_max": 490
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.8052,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 1058,
+            "x_max": 478,
+            "y_max": 1084
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.7938,
+          "bbox": {
+            "x_min": 330,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.7855,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 491,
+            "x_max": 516,
+            "y_max": 518
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.7838,
+          "bbox": {
+            "x_min": 205,
+            "y_min": 318,
+            "x_max": 350,
+            "y_max": 343
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.7728,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 436,
+            "x_max": 537,
+            "y_max": 462
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.7543,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 1276,
+            "x_max": 438,
+            "y_max": 1302
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7208,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 1159,
+            "x_max": 673,
+            "y_max": 1184
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.7199,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 1086,
+            "x_max": 913,
+            "y_max": 1113
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6994,
+          "bbox": {
+            "x_min": 158,
+            "y_min": 1130,
+            "x_max": 395,
+            "y_max": 1155
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6968,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 407,
+            "x_max": 744,
+            "y_max": 433
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.6965,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 714,
+            "x_max": 550,
+            "y_max": 747
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6918,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 139,
+            "x_max": 262,
+            "y_max": 164
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.646,
+          "bbox": {
+            "x_min": 273,
+            "y_min": 258,
+            "x_max": 503,
+            "y_max": 283
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6449,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 943,
+            "x_max": 520,
+            "y_max": 964
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6447,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 679,
+            "x_max": 768,
+            "y_max": 704
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.6271,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 855,
+            "x_max": 866,
+            "y_max": 881
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "List-item",
+          "class_id": 3,
+          "score": 0.5928,
+          "bbox": {
+            "x_min": 160,
+            "y_min": 105,
+            "x_max": 616,
+            "y_max": 129
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.5555,
+          "bbox": {
+            "x_min": 277,
+            "y_min": 197,
+            "x_max": 564,
+            "y_max": 223
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5346,
+          "bbox": {
+            "x_min": 272,
+            "y_min": 138,
+            "x_max": 473,
+            "y_max": 163
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.5184,
+          "bbox": {
+            "x_min": 277,
+            "y_min": 169,
+            "x_max": 389,
+            "y_max": 192
+          },
+          "image_file": null,
+          "s3_key": null
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "detections": [
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9861,
+          "bbox": {
+            "x_min": 491,
+            "y_min": 683,
+            "x_max": 832,
+            "y_max": 924
+          },
+          "image_file": "b0c7c239df0640ebbb97315f21da8203.png",
+          "s3_key": "pictures/b0c7c239df0640ebbb97315f21da8203.png"
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.9832,
+          "bbox": {
+            "x_min": 791,
+            "y_min": 161,
+            "x_max": 1152,
+            "y_max": 417
+          },
+          "image_file": "809d34cfe60e4bd4bbb96071d185a90f.png",
+          "s3_key": "pictures/809d34cfe60e4bd4bbb96071d185a90f.png"
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.9486,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 133,
+            "x_max": 543,
+            "y_max": 165
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-footer",
+          "class_id": 4,
+          "score": 0.931,
+          "bbox": {
+            "x_min": 331,
+            "y_min": 1550,
+            "x_max": 985,
+            "y_max": 1575
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9239,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 989,
+            "x_max": 1157,
+            "y_max": 1014
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.9151,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 617,
+            "x_max": 1148,
+            "y_max": 673
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.891,
+          "bbox": {
+            "x_min": 537,
+            "y_min": 1267,
+            "x_max": 739,
+            "y_max": 1329
+          },
+          "image_file": "479f8117e09c4dcd9191c7f5709d8b3c.png",
+          "s3_key": "pictures/479f8117e09c4dcd9191c7f5709d8b3c.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8802,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 561,
+            "x_max": 1097,
+            "y_max": 609
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Page-header",
+          "class_id": 5,
+          "score": 0.8557,
+          "bbox": {
+            "x_min": 1170,
+            "y_min": 78,
+            "x_max": 1181,
+            "y_max": 95
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.8081,
+          "bbox": {
+            "x_min": 322,
+            "y_min": 343,
+            "x_max": 662,
+            "y_max": 364
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7868,
+          "bbox": {
+            "x_min": 428,
+            "y_min": 1018,
+            "x_max": 479,
+            "y_max": 1041
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7867,
+          "bbox": {
+            "x_min": 487,
+            "y_min": 1018,
+            "x_max": 545,
+            "y_max": 1044
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7818,
+          "bbox": {
+            "x_min": 486,
+            "y_min": 1046,
+            "x_max": 544,
+            "y_max": 1072
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7766,
+          "bbox": {
+            "x_min": 166,
+            "y_min": 1018,
+            "x_max": 218,
+            "y_max": 1041
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7736,
+          "bbox": {
+            "x_min": 428,
+            "y_min": 1047,
+            "x_max": 480,
+            "y_max": 1070
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7637,
+          "bbox": {
+            "x_min": 226,
+            "y_min": 1018,
+            "x_max": 285,
+            "y_max": 1044
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.753,
+          "bbox": {
+            "x_min": 427,
+            "y_min": 1075,
+            "x_max": 482,
+            "y_max": 1101
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7514,
+          "bbox": {
+            "x_min": 275,
+            "y_min": 1340,
+            "x_max": 1025,
+            "y_max": 1375
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7461,
+          "bbox": {
+            "x_min": 489,
+            "y_min": 1075,
+            "x_max": 547,
+            "y_max": 1101
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Formula",
+          "class_id": 2,
+          "score": 0.744,
+          "bbox": {
+            "x_min": 649,
+            "y_min": 1018,
+            "x_max": 786,
+            "y_max": 1044
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7367,
+          "bbox": {
+            "x_min": 427,
+            "y_min": 1104,
+            "x_max": 482,
+            "y_max": 1130
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7359,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 343,
+            "x_max": 314,
+            "y_max": 368
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Section-header",
+          "class_id": 7,
+          "score": 0.735,
+          "bbox": {
+            "x_min": 207,
+            "y_min": 198,
+            "x_max": 451,
+            "y_max": 223
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7331,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 460,
+            "x_max": 723,
+            "y_max": 486
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7096,
+          "bbox": {
+            "x_min": 167,
+            "y_min": 1075,
+            "x_max": 255,
+            "y_max": 1101
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.7032,
+          "bbox": {
+            "x_min": 167,
+            "y_min": 1046,
+            "x_max": 219,
+            "y_max": 1070
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6859,
+          "bbox": {
+            "x_min": 168,
+            "y_min": 1104,
+            "x_max": 255,
+            "y_max": 1130
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6835,
+          "bbox": {
+            "x_min": 487,
+            "y_min": 1104,
+            "x_max": 546,
+            "y_max": 1130
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Picture",
+          "class_id": 6,
+          "score": 0.6661,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 495,
+            "x_max": 160,
+            "y_max": 524
+          },
+          "image_file": "9a4e3b44990a46bfb984db47e14d8cea.png",
+          "s3_key": "pictures/9a4e3b44990a46bfb984db47e14d8cea.png"
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.6204,
+          "bbox": {
+            "x_min": 456,
+            "y_min": 1378,
+            "x_max": 843,
+            "y_max": 1396
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.61,
+          "bbox": {
+            "x_min": 167,
+            "y_min": 506,
+            "x_max": 539,
+            "y_max": 528
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5762,
+          "bbox": {
+            "x_min": 132,
+            "y_min": 256,
+            "x_max": 725,
+            "y_max": 282
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.5634,
+          "bbox": {
+            "x_min": 222,
+            "y_min": 1046,
+            "x_max": 285,
+            "y_max": 1072
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.3823,
+          "bbox": {
+            "x_min": 262,
+            "y_min": 1075,
+            "x_max": 286,
+            "y_max": 1100
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.3783,
+          "bbox": {
+            "x_min": 131,
+            "y_min": 314,
+            "x_max": 601,
+            "y_max": 340
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.3141,
+          "bbox": {
+            "x_min": 261,
+            "y_min": 1104,
+            "x_max": 286,
+            "y_max": 1129
+          },
+          "image_file": null,
+          "s3_key": null
+        },
+        {
+          "class": "Text",
+          "class_id": 9,
+          "score": 0.3129,
+          "bbox": {
+            "x_min": 133,
+            "y_min": 283,
+            "x_max": 702,
+            "y_max": 310
+          },
+          "image_file": null,
+          "s3_key": null
+        }
+      ]
+    }
+  ],
+  "total_detections": 202,
+  "total_pictures": 24,
+  "processed_at": "2026-04-19T19:04:40.080000"
+}
